@@ -44,6 +44,7 @@ INSTALLED_APPS = [
     'debug_toolbar',
     'polls',
     'posts',
+    'rest_framework',
 ]
 
 MIDDLEWARE = [
