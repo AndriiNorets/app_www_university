@@ -1,3 +1,6 @@
 poetry.lock
+/mysite/*/__pycache__
+*.pyc
+/.idea/
 /mysite/mysite/__pycache__/
 /mysite/polls/__pycache__/
